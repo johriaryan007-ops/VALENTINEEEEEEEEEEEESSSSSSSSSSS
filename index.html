@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home 💕</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ffe5f1,#fff5e4);
+text-align:center;
+padding:50px;
+color:#5a4a4a;
+}
+
+nav{
+margin-bottom:30px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+font-size:20px;
+color:#ff6b9d;
+font-weight:bold;
+}
+
+h1{
+color:#ff6b9d;
+font-size:3rem;
+}
+
+button{
+padding:15px 40px;
+font-size:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+margin:20px;
+}
+
+.yes{
+background:#ff6b9d;
+color:white;
+}
+
+.no{
+background:#ddd;
+}
+
+#msg{
+display:none;
+font-size:24px;
+margin-top:30px;
+color:#ff6b9d;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1>Will You Be My Valentine? 💕</h1>
+
+<button class="yes" onclick="yesClick()">YES 💖</button>
+<button class="no" onmouseover="moveNo(this)">No 😢</button>
+
+<div id="msg">
+Yay! You said YES 🎉💕
+</div>
+
+<script>
+function yesClick(){
+document.getElementById("msg").style.display="block";
+}
+
+function moveNo(btn){
+btn.style.position="absolute";
+btn.style.left=Math.random()*window.innerWidth+"px";
+btn.style.top=Math.random()*window.innerHeight+"px";
+}
+</script>
+
+</body>
+</html>
